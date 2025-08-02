@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SpendBloom" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/navy_blue</item>
+        <item name="colorPrimaryVariant">@color/coral_orange</item>
+        <item name="colorOnPrimary">@color/ivory</item>
+        <item name="android:statusBarColor">@color/navy_blue</item>
+    </style>
+</resources>
